@@ -4,21 +4,21 @@ Use this project file for all pstack model settings, including reads, fallbacks,
 
 Pass each entry's model and effort separately to Agent. Panel lists run one seat per entry.
 
-# budget: large (xhigh)
-feature, refactoring: opus xhigh
-bug-fix: opus xhigh
-perf-issue: opus xhigh
-hillclimb: opus xhigh
-judgment and prose: opus xhigh
-hardest tasks: opus xhigh
-how explorer: opus xhigh
-how explainer: opus xhigh
-why investigators: opus xhigh
-why synthesizer: opus xhigh
-reflect tooling: opus xhigh
-reflect judgment, divergent, synthesizer: opus xhigh
-arena runners: opus xhigh, sonnet xhigh
-arena cross-judge pool: opus xhigh, sonnet xhigh
-swarm workers: opus xhigh
-architect runners: opus xhigh, sonnet xhigh
-interrogate reviewers: opus xhigh, sonnet xhigh
+# budget: mixed (opus medium, sonnet xhigh)
+feature, refactoring: opus medium
+bug-fix: opus medium
+perf-issue: opus medium
+hillclimb: opus medium
+judgment and prose: opus medium
+hardest tasks: opus medium
+how explorer: opus medium
+how explainer: opus medium
+why investigators: opus medium
+why synthesizer: opus medium
+reflect tooling: opus medium
+reflect judgment, divergent, synthesizer: opus medium
+arena runners: opus medium, sonnet xhigh
+arena cross-judge pool: opus medium, sonnet xhigh
+swarm workers: opus medium
+architect runners: opus medium, sonnet xhigh
+interrogate reviewers: opus medium, sonnet xhigh
